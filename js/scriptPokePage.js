@@ -8,11 +8,10 @@ const createContainerList = document.createElement("div")
 createContainerList.className = "containerList";
 createContainerList.id = "showList";
 
-
+//Estoy creando esta funcion
 async function searchPokemon() {
     let inputText = document.getElementById("inputText").value;
     console.log(inputText);
-    
     
     inputText.value = "";
     const response = await fetch("https://pokeapi.co/api/v2/pokemon");
